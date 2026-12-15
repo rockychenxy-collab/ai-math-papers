@@ -19,7 +19,7 @@
 - 纯新闻评论、回顾性文章不收录；只收有明确论文/手稿/证明宣称的条目。
 - BibTeX 中信息不全的字段留空并注释，不编造 DOI/arXiv 号。
 
-## 总索引（25 条，截至 2026-12-14）
+## 总索引（27 条，截至 2026-12-15）
 
 | 日期 | 论文/宣称 | 作者/机构 | 状态 | 笔记 |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@
 | 2026-12-04 | 光滑四维庞加莱猜想证否宣称（OpenAI 六篇手稿） | OpenAI；Anthropic（Alpöge）有类似构造 | 单个 exotic 球面经独立机器复核；无穷族未验证；未同行评议 | [笔记](papers/2026-12-04-openai-smooth-poincare-disproof.md) |
 | 2026-12-05 | DeepMind Formal Papers：约 2.8 万篇论文的 Lean 4 形式化库 | Google DeepMind | 工具/资源发布（自称预期有错） | [笔记](papers/2026-12-05-formal-papers.md) |
 | 2026-12-06 | 正特征奇点消解的匿名 Lean 证明（约 450 万行） | 匿名寄件人（经 Bhargav Bhatt、János Kollár 公布） | 机器核查通过（Comparator 对照）；作者与 AI 参与未知；未同行评议 | [笔记](papers/2026-12-06-resolution-of-singularities-anonymous.md) |
-| 2026-12-07 | Alpöge 宣称 abc 猜想等八项结果（仅陈述、无证明） | Levent Alpöge 与一位匿名同事（重度使用 Claude） | 仅声称·未验证；证明未公开 | [笔记](papers/2026-12-07-alpoge-abc-claims.md) |
+| 2026-12-07 | Alpöge 宣称 abc 猜想等八项结果（41 项陈述经 Sutherland 独立机器核查） | Levent Alpöge 与一位匿名同事（重度使用 Claude） | 机器核查通过（独立复核 41/41）；陈述忠实性仅部分桥接；未同行评议 | [笔记](papers/2026-12-07-alpoge-abc-claims.md) |
 | 2026-12-07 | 对称 q-稳定性猜想全区间证明（Google 团队） | Adel Javanmard、Vahab Mirrokni、David P. Woodruff（Google） | 预印本·作者方机器核查；无独立重建；未同行评议 | [笔记](papers/2026-12-07-q-stability.md) |
 | 2026-12-10 | 四圈检测的超线性量子查询下界（Troy Lee） | Troy Lee | 预印本·未同行评议 | [笔记](papers/2026-12-10-troy-lee-four-cycle.md) |
 | 2026-12-10 | Nous Research Proof Finder 及 12 项结果 | Nous Research | 工具已发布；12 项结果为未验证的声称 | [笔记](papers/2026-12-10-nous-proof-finder.md) |
@@ -48,3 +48,5 @@
 | 2026-12-12 | OpenAI 手稿族 383：abc 显式界、Vojta、有效 Zilber–Pink | OpenAI（未具名未发布内部模型） | 机器核查通过（独立复核，陈述层）；未同行评议 | [笔记](papers/2026-12-12-openai-abc-vojta-zilberpink.md) |
 | 2026-12-12 | OpenAI 手稿族 384：扩展黎曼猜想（Dedekind zeta）145 页 | OpenAI（未具名未发布内部模型） | 机器核查通过（两处独立复核）；未同行评议；Clay 未决定 | [笔记](papers/2026-12-12-openai-extended-riemann.md) |
 | 2026-12-13 | 有界素数间隙 H₁ ≤ 168（Song Yue） | Song Yue | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-13-song-yue-bounded-gaps-168.md) |
+| 2026-12-14 | OpenAI 手稿族 385：比尔猜想、费马大定理新证明与 Erdős–Mollin–Walsh 猜想 | OpenAI（未具名未发布内部模型） | 比尔/费马 Lean 证明经一处外部构建核查通过；其余主结果仅声称；未同行评议 | [笔记](papers/2026-12-14-openai-beal-family.md) |
+| 2026-12-14 | 有界素数间隙 H₁ ≤ 168 的第二条路线（Xinrui Li 等，Kimi 主导） | Xinrui Li 提交（Kimi K3.1 Pro 主导，GPT 6.2 Astra 审计） | 仅声称·未验证；Lean 组装非端到端；未同行评议 | [笔记](papers/2026-12-14-li-bounded-gaps-168.md) |
