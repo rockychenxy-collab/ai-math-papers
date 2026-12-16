@@ -14,7 +14,7 @@ Sutherland 独立机器核查：abc 三项核心陈述通过、仅用三条标�
 
 ## 验证状态与进展
 
-陈述是否等于论文所称的猜想尚未由数学家审定；未同行评议。
+2026-12-15，OpenAI 修正后的 MinimalFourTermException 陈述文件（仅改陈述文件、证明未动）通过全部核查，abc 四项 Comparator 挑战至此全部通过；经典 abc 陈述与 Formal Conjectures 逐字一致。2026-12-13 起已有第三方（M. V. Prizmic）用 OpenAI 的 abc 定理在 Lean 中推出 Fermat–Catalan、Pillai 等经典推论（机器核查链，与 abc 本身同进退，不单列为已解决）。陈述是否等于论文所称的猜想（尤其有效界与数域版）尚未由数学家审定；截至 2026-12-16 无专家审读发表，未同行评议。
 
 ## 争议与限定
 
@@ -23,3 +23,4 @@ Sutherland 独立机器核查：abc 三项核心陈述通过、仅用三条标�
 ## 来源
 
 - https://github.com/openai/math/blob/main/history.md#december-12-2026
+- https://cairn-commons.com/guides/abc-conjecture-proof-claims-december-2026

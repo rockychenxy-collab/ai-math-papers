@@ -19,7 +19,7 @@
 - 纯新闻评论、回顾性文章不收录；只收有明确论文/手稿/证明宣称的条目。
 - BibTeX 中信息不全的字段留空并注释，不编造 DOI/arXiv 号。
 
-## 总索引（27 条，截至 2026-12-15）
+## 总索引（28 条，截至 2026-12-16）
 
 | 日期 | 论文/宣称 | 作者/机构 | 状态 | 笔记 |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@
 | 2026-11-30 | 格密码四篇论文（Anthropic） | Anthropic | 已发布；独立评估称无实质威胁 | [笔记](papers/2026-11-30-anthropic-lattice-cryptography.md) |
 | 2026-12-01 | abc 猜想的次指数界（Pasten，人类作者·对照条目） | Héctor Pasten | 预印本·未同行评议（完整证明已公开） | [笔记](papers/2026-12-01-pasten-abc-bound.md) |
 | 2026-12-01 | 有界素数间隙 H₁ ≤ 176（Song–Yue） | Zhao Song、Song Yue | 预印本·未同行评议 | [笔记](papers/2026-12-01-song-yue-bounded-gaps-176.md) |
-| 2026-12-02 | 不变子空间问题反例（Claude 5 页论文）及后续 | Claude（Anthropic，唯一署名作者） | 机器核查通过（仓库自检）；人类审阅进行中；未同行评议 | [笔记](papers/2026-12-02-invariant-subspace-counterexample.md) |
+| 2026-12-02 | 不变子空间问题反例（Claude 5 页论文）及后续（含陶哲轩 35 页阐释） | Claude（Anthropic，唯一署名作者） | 机器核查通过（仓库自检）；陶哲轩阐释非评议、仍有小步未走完；未同行评议 | [笔记](papers/2026-12-02-invariant-subspace-counterexample.md) |
 | 2026-12-02 | 腾讯混元 Hy4 / HYM140 开放数学题基准 | 腾讯混元 | 厂商自报·待独立核验 | [笔记](papers/2026-12-02-tencent-hym140.md) |
 | 2026-12-04 | 光滑四维庞加莱猜想证否宣称（OpenAI 六篇手稿） | OpenAI；Anthropic（Alpöge）有类似构造 | 单个 exotic 球面经独立机器复核；无穷族未验证；未同行评议 | [笔记](papers/2026-12-04-openai-smooth-poincare-disproof.md) |
 | 2026-12-05 | DeepMind Formal Papers：约 2.8 万篇论文的 Lean 4 形式化库 | Google DeepMind | 工具/资源发布（自称预期有错） | [笔记](papers/2026-12-05-formal-papers.md) |
@@ -48,5 +48,6 @@
 | 2026-12-12 | OpenAI 手稿族 383：abc 显式界、Vojta、有效 Zilber–Pink | OpenAI（未具名未发布内部模型） | 机器核查通过（独立复核，陈述层）；未同行评议 | [笔记](papers/2026-12-12-openai-abc-vojta-zilberpink.md) |
 | 2026-12-12 | OpenAI 手稿族 384：扩展黎曼猜想（Dedekind zeta）145 页 | OpenAI（未具名未发布内部模型） | 机器核查通过（两处独立复核）；未同行评议；Clay 未决定 | [笔记](papers/2026-12-12-openai-extended-riemann.md) |
 | 2026-12-13 | 有界素数间隙 H₁ ≤ 168（Song Yue） | Song Yue | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-13-song-yue-bounded-gaps-168.md) |
-| 2026-12-14 | OpenAI 手稿族 385：比尔猜想、费马大定理新证明与 Erdős–Mollin–Walsh 猜想 | OpenAI（未具名未发布内部模型） | 比尔/费马 Lean 证明经一处外部构建核查通过；其余主结果仅声称；未同行评议 | [笔记](papers/2026-12-14-openai-beal-family.md) |
+| 2026-12-14 | OpenAI 手稿族 385：比尔猜想、费马大定理新证明与 Erdős–Mollin–Walsh 猜想 | OpenAI（未具名未发布内部模型） | 比尔/费马 Lean 证明经 Sutherland 独立机器核查全部通过；其余主结果仅声称；未同行评议 | [笔记](papers/2026-12-14-openai-beal-family.md) |
 | 2026-12-14 | 有界素数间隙 H₁ ≤ 168 的第二条路线（Xinrui Li 等，Kimi 主导） | Xinrui Li 提交（Kimi K3.1 Pro 主导，GPT 6.2 Astra 审计） | 仅声称·未验证；Lean 组装非端到端；未同行评议 | [笔记](papers/2026-12-14-li-bounded-gaps-168.md) |
+| 2026-12-15 | 有界素数间隙 H₁ ≤ 162（Song Yue）及附录蕴含 ≤158 | Song Yue；金杭 裘（GPT-6.3 Astra 实质参与） | 仅声称·未验证；158 为条件性蕴含、非独立验证；未同行评议 | [笔记](papers/2026-12-15-song-yue-bounded-gaps-162.md) |

@@ -2,7 +2,7 @@
 
 - **日期**：2026-12-14（手稿日期；2026-12-15 07:46 UTC 合入 openai/math 公开仓库）
 - **作者/机构**：OpenAI（未具名未发布内部模型）
-- **状态**：比尔猜想与费马大定理的 Lean 证明经一处外部构建核查通过；未同行评议；其余主结果未形式化、仅声称
+- **状态**：比尔猜想与费马大定理的 Lean 证明经 Sutherland 独立机器核查全部通过（2026-12-15）；未同行评议；其余主结果未形式化、仅声称
 
 ## 宣称内容
 
@@ -24,7 +24,9 @@ Lean 形式化只覆盖比尔猜想与费马大定理，且 OpenAI 自注“Lean
 
 2026-12-15，Vibe Math Lab 作者（自述非数论专家）在其个人电脑上外部构建了该 Lean 证明：取仓库 12-14 提交 d8a83e9、钉住的 Lean v4.34.1 与库版本、未改动任何文件，比尔与费马目标共 5,240 个构建步骤 24 分钟无错误完成；`#print axioms` 显示仅依赖 Lean 三条标准公理（propext、Classical.choice、Quot.sound），无 sorry、无额外假设；目标陈述在仅加载 Mathlib 与加载全部 OpenAI 代码两种情形下展开逐字一致。构建日志与命令公开于 Zenodo，可复现。
 
-限定：这是一台机器、一个 Lean 内核的一次构建；未运行 OpenAI 官方 Comparator（需 Linux 沙箱）；无第二独立检查器；尚无具名数论专家发表对证明（论文约 600 页或 Lean 路线）的审读意见。Erdős–Mollin–Walsh、Nagell–Ljunggren、带符号 Catalan 等未形式化结果仍为未验证的声称。比尔奖按 AMS 规则要求在受尊重的同行评议期刊发表并获数学界普遍接受至少两年，仓库发布远未满足。
+限定：这是一台机器、一个 Lean 内核的一次构建；未运行 OpenAI 官方 Comparator（需 Linux 沙箱）；无第二独立检查器；尚无具名数论专家发表对证明（论文约 600 页或 Lean 路线）的审读意见。
+
+2026-12-15 15:21 UTC（北京时间 23:21），MIT 的 Andrew Sutherland 公布独立核查结果：925 个模块、176,218 行 Lean，无网沙箱重建、Lean 内核与 lean4lean 等独立检查器重放全部通过，比尔与费马两定理仅依赖三条标准公理；比尔陈述与 DeepMind Formal Conjectures 表述逐字一致。Sutherland 同时注明：查的是 OpenAI challenge 文件里的陈述，陈述是否等于论文所称是另一问题；且 Lean 路线与 45 页论文路线不同，核查不为论文论证背书。状态由此由「一处外部构建通过」更新为「机器核查通过（独立复核）」；仍无专家审读、未同行评议，比尔奖的发表+两年接受条件未启动。Erdős–Mollin–Walsh、Nagell–Ljunggren、带符号 Catalan 等未形式化结果仍为未验证的声称。比尔奖按 AMS 规则要求在受尊重的同行评议期刊发表并获数学界普遍接受至少两年，仓库发布远未满足。
 
 ## 争议与限定
 
@@ -35,3 +37,5 @@ Lean 形式化只覆盖比尔猜想与费马大定理，且 OpenAI 自注“Lean
 - https://vibemathlab.com/news/beal-conjecture-fermat-last-theorem-openai-lean-claim-2026-12 （含外部构建记录与 Zenodo 日志链接）
 - https://www.orcarouter.ai/zh-CN/blog/openai-unreleased-model-beal-conjecture-proof
 - https://github.com/openai/math
+- https://cairn-commons.com/guides/beal-conjecture-proof-claim-december-2026
+- https://papex.org/blog/beal-conjecture-openai-proof-claim-lean
