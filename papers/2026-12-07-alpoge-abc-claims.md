@@ -2,7 +2,7 @@
 
 - **日期**：2026-12-07（宣称）；2026-12-12 证明送交核查，2026-12-14 核查结果公布
 - **作者/机构**：Levent Alpöge 与一位匿名同事（重度使用 Claude）
-- **状态**：机器核查通过（Sutherland 独立复核 41/41）；陈述忠实性仅部分桥接；未同行评议；无人类可读论文
+- **状态**：机器核查通过（Sutherland 独立复核 41/41，12-16 可读版后全部检查器跑完）；另 62 项未公布定理中 60 项经同规格核查；陈述忠实性仅部分桥接；未同行评议；无人类可读论文
 
 ## 宣称内容
 
@@ -18,6 +18,8 @@ Sutherland 核查（页面最后更新 2026-12-14 16:28 UTC，检查用 Claude C
 
 陈述忠实性：Sutherland 另公布桥接文件，证明 Alpöge 的有理数 abc 陈述蕴含 Formal Conjectures 中的 abc 陈述、其扩展黎曼陈述蕴含 Formal Conjectures 的 ERH（限 `Type` 宇宙，Formal Conjectures 对所有宇宙量化）；其余 39 项陈述是否等于所宣称的猜想尚未审定。Sutherland 原话：检查表明 Lean 接受了已公布陈述的证明，陈述是否表达了意图是另一问题，未在此解决。
 
+2026-12-16，Sutherland 发布可读版（github.com/AndrewVSutherland/alpoge-anon-claude，17:17 UTC 一次提交）：282,317 个编号名字换成可读名（2,193 个逐个选定并附说明，其余按签名/角色机器推断；改名可逆、能逐字节还原原档），并改 12 处证明使此前中途停止的检查器全部跑完（不改任何目标定理或声明的陈述）。更新后 41 项陈述对应的 59 个目标定理共 448 项检查 + 50 次全闭包重放全部通过，无检查器停止或触限。源码还证明了 62 项作者未公布的定理，Sutherland 为其中 60 项写了仅依赖 Mathlib 的独立陈述与桥接，480 项检查全部通过；含 Morton–Silverman 型一致有界性形状的预周期点上界、Frey–Mazur（ℚ，显式界）、Büchi 问题（ℤ）等。限定：这 60 项的陈述与命名由可读版选定、非作者宣称，是否等于所指猜想尚无具名专家公开审定；可读名是重构而非 Alpöge 原名，人类可读论文仍缺。
+
 ## 争议与限定
 
 形式化通过不等于同行评议、不等于数学界接受。无论文、无人类可读证明，代码名字混淆使人工审读几乎不可行；多伦多大学 Daniel Litt 12-14 公开批评此举“反科学”，Alpöge 回应称模型能理解代码、不理解愤怒的原因。OpenAI 12-12 发布同题手稿并附 Lean 核查（见对应条目），优先权之争未决；Alpöge 12-13 称手握约一个月前 RFC 3161 时间戳，仍为本人说法。
@@ -27,3 +29,5 @@ Sutherland 核查（页面最后更新 2026-12-14 16:28 UTC，检查用 Claude C
 - https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/
 - https://sysnote.net/news/alpoge-s-abc-and-vojta-lean-proofs-pass-sutherland-s-checks-for-all-41-statement
 - https://i10x.ai/news/abc-conjecture-proof-claim-claude-levent-alpoge-what-is-out
+- https://sysnote.net/news/sutherland-s-readable-edition-of-alpoge-s-lean-282-317-coded-names-replaced-11-p
+- https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html
