@@ -14,7 +14,7 @@ OpenAI 自称这批为“原始研究数据、非打磨过的学术论文”，�
 
 ## 验证状态与进展
 
-Sutherland（MIT）独立机器核查：Schanuel 陈述通过多重检查器、仅用三条标准公理（9 项挑战全过，全闭包内核重放当时仍在跑）。核查者明确：查的是 challenge 文件里的陈述，陈述是否等于论文所称的猜想尚未由数学家审定。
+Sutherland（MIT）独立机器核查：Schanuel 陈述通过多重检查器、仅用三条标准公理。2026-12-19 20:13 UTC 更新：全部检查完成，9 项挑战（含与 Formal Conjectures 一致的 Schanuel、AlgebraicIndependenceEPi、FourExponentials）在 5,993 模块、1,410,020 行 Lean 上全过，14 个定理仅依赖三条标准公理，全闭包 lean4lean 重放通过（单进程 Lean 内核全闭包重放内存不足）。核查者明确：查的是 challenge 文件里的陈述，陈述是否等于论文所称的猜想尚未由数学家审定。
 
 ## 争议与限定
 
@@ -23,3 +23,5 @@ Sutherland（MIT）独立机器核查：Schanuel 陈述通过多重检查器、�
 ## 来源
 
 - https://github.com/openai/math/blob/main/history.md#december-12-2026
+
+- https://math.mit.edu/~drew/schanuel/
