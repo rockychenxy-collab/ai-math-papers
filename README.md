@@ -19,7 +19,7 @@
 - 纯新闻评论、回顾性文章不收录；只收有明确论文/手稿/证明宣称的条目。
 - BibTeX 中信息不全的字段留空并注释，不编造 DOI/arXiv 号。
 
-## 总索引（30 条，截至 2026-12-17）
+## 总索引（68 条，截至 2026-12-21）
 
 | 日期 | 论文/宣称 | 作者/机构 | 状态 | 笔记 |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@
 | 2026-11-20 | 四维杨-米尔斯场严格构造的部分进展（OpenAI 与 Sussman–Alpöge） | OpenAI 内部模型；Ethan Sussman、Levent Alpöge（Claude） | 仅声称·未同行评议；千禧年奖未达成 | [笔记](papers/2026-11-20-yang-mills-partial-progress.md) |
 | 2026-11-23 | VP ≠ VNP over every field（Anthropic / Claude） | Claude（Anthropic 内部研究模型） | 机器核查通过（仓库自检+外部重跑）；未同行评议 | [笔记](papers/2026-11-23-anthropic-vp-vnp.md) |
 | 2026-11-23 | VP and VNP are different（OpenAI） | OpenAI（未具名内部模型） | 仅声称·未独立验证；未同行评议 | [笔记](papers/2026-11-23-openai-vp-vnp.md) |
-| 2026-11-25 | Google Cogentic 六篇 AI 生成数学论文 | Google Research / DeepMind（Cogentic 多智能体系统，Gemini 4） | 仅声称·未验证；Lean 形式化未公开 | [笔记](papers/2026-11-25-google-cogentic-six-papers.md) |
+| 2026-11-25 | Google Cogentic 六篇 AI 生成数学论文 | Google Research / DeepMind（Cogentic 多智能体系统，Gemini 4） | 仅声称·未同行评议；12-18 Google 官方博客称专家验证或 Lean 核查（自述） | [笔记](papers/2026-11-25-google-cogentic-six-papers.md) |
 | 2026-11-26 | 陈氏「1+2」在 GRH 下推广到全部偶数（Goldbach Research 等） | Zihao Shen、Nero Ziyu Li（Our Proof）；Goldbach Research 贡献者 | 条件性结果（依赖 GRH）；未同行评议 | [笔记](papers/2026-11-26-chen-1plus2-grh-extension.md) |
 | 2026-11-27 | 黎曼猜想的完整人类可读书面证明（Baiying Liu） | Baiying Liu（普渡大学） | 预印本·未同行评议；阐释进展 | [笔记](papers/2026-11-27-liu-written-proof-rh.md) |
 | 2026-11-30 | 格密码四篇论文（Anthropic） | Anthropic | 已发布；独立评估称无实质威胁 | [笔记](papers/2026-11-30-anthropic-lattice-cryptography.md) |
@@ -51,5 +51,43 @@
 | 2026-12-14 | OpenAI 手稿族 385：比尔猜想、费马大定理新证明与 Erdős–Mollin–Walsh 猜想 | OpenAI（未具名未发布内部模型） | 比尔/费马 Lean 证明经 Sutherland 独立机器核查全部通过；其余主结果仅声称；未同行评议 | [笔记](papers/2026-12-14-openai-beal-family.md) |
 | 2026-12-14 | 有界素数间隙 H₁ ≤ 168 的第二条路线（Xinrui Li 等，Kimi 主导） | Xinrui Li 提交（Kimi K3.1 Pro 主导，GPT 6.2 Astra 审计） | 仅声称·未验证；Lean 组装非端到端；未同行评议 | [笔记](papers/2026-12-14-li-bounded-gaps-168.md) |
 | 2026-12-15 | 有界素数间隙 H₁ ≤ 162（Song Yue）及附录蕴含 ≤158 | Song Yue；金杭 裘（GPT-6.3 Astra 实质参与） | 仅声称·未验证；158 为条件性蕴含、非独立验证；未同行评议 | [笔记](papers/2026-12-15-song-yue-bounded-gaps-162.md) |
+| 2026-12-15 | Carmichael 数计数 Erdős 猜想的第二证明（Granville 与 Claude） | Andrew Granville with Claude | 预印本·未同行评议；Pomerance 部分条件性 | [笔记](papers/2026-12-15-granville-claude-carmichael.md) |
 | 2026-12-16 | Brocard–Ramanujan 问题（n!+1 为平方数）的 Lean 证明宣称 | Florent Tariolle（GPT-6.3 Astra 智能体）；Dave Goel、Alex Berish 等同期宣称 | 机器核查通过（独立重建，陈述与 Formal Conjectures 对照一致）；关键不等式人类论述未审；未同行评议 | [笔记](papers/2026-12-16-brocard-ramanujan-lean.md) |
 | 2026-12-16 | 有界素数间隙 H₁ ≤ 158（Song Yue 全文版） | Song Yue | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-16-song-yue-bounded-gaps-158.md) |
+| 2026-12-16 | Hadwiger 猜想方向首个线性界 χ(G) ≤ 3t−2（Norin，GPT-6.3 Astra） | Sergey Norin | 预印本·未同行评议；仅声称·未验证 | [笔记](papers/2026-12-16-norin-hadwiger-linear-bound.md) |
+| 2026-12-16 | Maddux 灵活原子猜想（1994）证明宣称（Winkler，ChatGPT 6.3 Astra） | Paul Winkler | 预印本·作者方 Lean 形式化；未同行评议 | [笔记](papers/2026-12-16-winkler-flexible-atom.md) |
+| 2026-12-16 | Bhargava 等三篇 AI 辅助论文：S6 六次域判别式密度、Cohen–Lenstra 3/5-挠情形 | Manjul Bhargava、Robert Lemke Oliver、Fatemehzahra Janbazi（Claude Fable、ChatGPT 辅助） | 预印本·未同行评议；人类理解「some parts」 | [笔记](papers/2026-12-16-bhargava-three-papers.md) |
+| 2026-12-17 | 精确欧氏 CVP 突破 2ⁿ 屏障宣称（Gao–Hu，ChatGPT 6.3 Astra） | Yiming Gao、Honggang Hu | 仅声称·未验证；作者方 Lean 形式化；未同行评议 | [笔记](papers/2026-12-17-gao-hu-cvp-2n-barrier.md) |
+| 2026-12-17 | 1/3–2/3 与 Brightwell–Sah 猜想的 Lean 形式验证（Heilman 等） | Heilman、Aires、Bai、Chan（证明与形式化为 ChatGPT 6.3 Astra） | 作者方形式验证（假设 Kahn–Saks、native_decide）；未同行评议 | [笔记](papers/2026-12-17-one-third-two-thirds-formal.md) |
+| 2026-12-17 | Onsager 猜想临界指数 Besov 情形构造宣称（Cheskidov，Codex 辅助） | Alexey Cheskidov | 预印本·未同行评议；仅声称·未验证 | [笔记](papers/2026-12-17-cheskidov-onsager-critical.md) |
+| 2026-12-17 | 加性基猜想证明公告（Lowen–Zhu，重度 AI 辅助） | Chayim Lowen、Daniel G. Zhu | 仅声称·未验证（1 页公告，阐释撰写中） | [笔记](papers/2026-12-17-lowen-zhu-additive-basis.md) |
+| 2026-12-17 | Anthropic Rattle / AnTT 可验证系统语言与证明助手 | Anthropic | 工具发布（研究预览，未审计、自承有漏洞） | [笔记](papers/2026-12-17-anthropic-rattle-antt.md) |
+| 2026-12-17 | Cheng–Yau 猜想解决宣称（Hsiao 等，ChatGPT 6 实质协助） | Chin-Yu Hsiao、Xiaojun Huang、Xiaoshan Li、Guokuan Shao | 预印本·未同行评议；仅声称·未验证 | [笔记](papers/2026-12-17-cheng-yau-conjecture.md) |
+| 2026-12-17 | Hartvigsen 猜想证明宣称：加权无三角 2-匹配（Mömke） | Tobias Mömke（ChatGPT 辅助） | 预印本·作者方 Lean 形式化；未同行评议 | [笔记](papers/2026-12-17-hartvigsen-conjecture.md) |
+| 2026-12-17 | 加性基猜想完整证明宣称（Keevash，ChatGPT 合作） | Peter Keevash | 预印本·未同行评议；仅声称·未验证 | [笔记](papers/2026-12-17-keevash-additive-basis.md) |
+| 2026-12-17 | 半定规划可行性几乎总是多项式时间宣称（Tang–Lim） | Tianyun Tang、Lek-Heng Lim（AI 辅助） | 预印本·作者方 Lean 形式化；未同行评议 | [笔记](papers/2026-12-17-sdp-feasibility-polynomial.md) |
+| 2026-12-17 | MMSE 猜想证否宣称（Lara Benitez，多模型辅助） | Jose Antonio Lara Benitez | 预印本·作者方 Lean 形式化；未同行评议 | [笔记](papers/2026-12-17-mmse-conjecture-disproof.md) |
+| 2026-12-18 | k-full 数本原等差数列 A(k)=2（k≥4）Lean 内核验证宣称（Heddon） | Chris Heddon（GPT-6/Gemini 4/Claude 5） | 作者方机器核查（lean4checker 重放）；未同行评议 | [笔记](papers/2026-12-18-heddon-kfull-ap.md) |
+| 2026-12-18 | Erdős–Nešetřil 猜想大 Δ 情形证明宣称 | Ramon I. Garcia、Bernard Lidický、Abhishek Methuku | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-18-erdos-nesetril-strong-edge-colouring.md) |
+| 2026-12-18 | 三维 Euler 有限时间爆破构造宣称（Bang–Cheskidov） | Jeaheang Bang、Alexey Cheskidov（Codex 辅助） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-18-bang-cheskidov-euler-blowup.md) |
+| 2026-12-18 | 确定性动态字典近紧界宣称（GPT 6.3 Astra） | Yang Hu、John Kuszmaul、William Kuszmaul、Jingxun Liang | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-18-dynamic-dictionaries.md) |
+| 2026-12-18 | Erdős 平面不同距离猜想证明宣称（GPT-6.3 Astra） | Liam Price 投稿（GPT-6.3 Astra） | 仅声称·未验证；人类理解 none | [笔记](papers/2026-12-18-erdos-distinct-distances.md) |
+| 2026-12-18 | Erdős #393 Lean 解决宣称（Hartley，Claude Opus 5.5） | Jonathan S. Hartley | 仅声称·作者方形式化；未同行评议 | [笔记](papers/2026-12-18-erdos-393-hartley.md) |
+| 2026-12-18 | 非对称 root-bit 重构完整相界 Lean 宣称（McCracken） | Gavin McCracken（LLM 辅助） | 仅声称·作者方形式化；未同行评议 | [笔记](papers/2026-12-18-root-bit-reconstruction.md) |
+| 2026-12-19 | 四项 Erdős–Woods 猜想宣称（Codex，条件性） | justin（OpenAI Codex） | 条件性·仅声称·未验证；未同行评议 | [笔记](papers/2026-12-19-erdos-woods-four-term.md) |
+| 2026-12-19 | OpenAI 手稿族 386：BSD 秩猜想、Sha 有限性、椭圆曲线黎曼假设与 Tate 猜想 | OpenAI（未具名内部模型） | 机器核查通过（Sutherland 独立复核，48/48，含自提取 EllipticRH）；首项系数一般情形未定；未同行评议；Clay 未决定 | [笔记](papers/2026-12-19-openai-bsd-family-386.md) |
+| 2026-12-19 | Jacobson 猜想（1956）反例宣称 | Jason Bell、Jason Fang（Claude Fable 5.2 发现） | 预印本·未同行评议；仅声称·未验证 | [笔记](papers/2026-12-19-jacobson-conjecture-counterexample.md) |
+| 2026-12-19 | van der Waerden 猜想（1936）完整证明宣称 | Alexei Entin（ChatGPT Astra、Claude Opus 5.5） | 预印本·未同行评议；仅声称·未验证 | [笔记](papers/2026-12-19-van-der-waerden-galois.md) |
+| 2026-12-19 | 单一固定递推 Holonomic Positivity 不可判定宣称 | Bacik、Ouaknine、Wieser、Worrell（ChatGPT Astra） | 预印本·未同行评议；仅声称·未验证 | [笔记](papers/2026-12-19-holonomic-positivity-undecidable.md) |
+| 2026-12-19 | 隐子群问题与黑盒有限群阶量子多项式算法宣称 | Jonas Haferkamp、Simon Schmidt（ChatGPT、Claude Fable） | 预印本·未同行评议；仅声称·未验证 | [笔记](papers/2026-12-19-hidden-subgroup-quantum.md) |
+| 2026-12-19 | 双曲 Stoker 猜想全维证明宣称 | Jinmin Wang、Zhizhang Xie、Bo Zhu（ChatGPT） | 预印本·未同行评议；仅声称·未验证 | [笔记](papers/2026-12-19-hyperbolic-stoker-conjecture.md) |
+| 2026-12-19 | Macdonald–Kostka 多项式正组合公式宣称 | Ziyang Jiang、Naihuan Jing、Ning Liu（ChatGPT 6.3 Astra） | 预印本·未同行评议；仅声称·未验证 | [笔记](papers/2026-12-19-macdonald-kostka-tableau.md) |
+| 2026-12-19 | Erdős–Fishburn 猜想大 k 情形条件性解决与数域距离常数宣称 | Alon Amit（Claude Fable 5.2） | 条件性·仅声称·未验证；未同行评议 | [笔记](papers/2026-12-19-erdos-fishburn-conditional.md) |
+| 2026-12-19 | 丢番图四元组正则性猜想证明宣称 | Andrej Dujella、Matija Kazalicki、Sinisa Slijepcevic（Cantab Pi Aleph、ChatGPT Astra 6.3） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-19-diophantine-quadruples-regularity.md) |
+| 2026-12-19 | Dykema–Schultz 猜想（2006）证否宣称 | Soumyashant Nayak、Renu Shekhawat（AI 辅助） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-19-dykema-schultz-disproof.md) |
+| 2026-12-20 | Erdős 问题 #713 有理 Turán 指数猜想否定解决宣称 | Liying Kang、Yuanpei Wang、Xiamiao Zhao（ChatGPT 6.3 Astra、Gemini Carbon） | 仅声称·作者方 Lean 形式化；未同行评议 | [笔记](papers/2026-12-20-erdos-713-rational-turan.md) |
+| 2026-12-20 | Kneser–Poulsen 猜想（1954/1955）全维证明宣称 | Heng Ma（ChatGPT GPT-6.3 Astra） | 仅声称·未验证；人类理解 none | [笔记](papers/2026-12-20-kneser-poulsen.md) |
+| 2026-12-20 | Fejes Tóth 三维强香肠猜想（1975）证明宣称 | Zihan Liu（ChatGPT GPT 6.3 Astra） | 仅声称·未验证；人类理解 none | [笔记](papers/2026-12-20-fejes-toth-sausage.md) |
+| 2026-12-20 | Upper Matching 猜想（2008）大 n 一致证明宣称 | Sidhartha Mani、Pranjal Mittal（Cosecant AI） | 仅声称·作者方 Lean 验证；未同行评议 | [笔记](papers/2026-12-20-upper-matching-conjecture.md) |
+| 2026-12-20 | Plurality is Stablest 与 Standard Simplex 猜想证否宣称 | Yutong Zhang、Yaoran Yang（AI 生成） | 仅声称·未验证；人类理解 none | [笔记](papers/2026-12-20-plurality-is-stablest-disproof.md) |
+| 2026-12-20 | Broué 阿贝尔亏群猜想（1990）归约宣称 | Baoyu Zhang（AI 辅助） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-20-broue-abelian-defect-reduction.md) |

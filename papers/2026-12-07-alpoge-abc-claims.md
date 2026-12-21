@@ -31,3 +31,14 @@ Sutherland 核查（页面最后更新 2026-12-14 16:28 UTC，检查用 Claude C
 - https://i10x.ai/news/abc-conjecture-proof-claim-claude-levent-alpoge-what-is-out
 - https://sysnote.net/news/sutherland-s-readable-edition-of-alpoge-s-lean-282-317-coded-names-replaced-11-p
 - https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html
+
+## 2026-12-19 进展：Alpöge 道歉与「The Definition」说明
+
+Lozano-Robledo 公开信签署 12-19 达 439 人（16 日 196、17 日 172、18 日 71；含学生与独立研究者，不全是数学家）。Alpöge 12-19 在 X 长帖道歉：称 Claude 密码学防护使清理 Lean 证明困难、被迫降级模型并程序化改名以便分享，「显然是个错误」「非常抱歉」，但仍称权衡正确；并称关键想法「The Definition」因担心加速密码学研究而未公开、无发布日期，同事 Luke Sernau 已为全部结果做出更可读 Lean（本人说法）。Anthropic 截至 12-19 仍无公开回应。此进展不改变机器核查通过、陈述忠实性部分桥接、未同行评议的状态。
+
+- https://clashreport.com/world/articles/alpoge-apologizes-for-scrambled-ai-proofs-citing-claude-s-own-safeguards-lxlyx175ztc
+- https://traictory.com/news/2026-12-19-alpoge-petition
+
+## 2026-12-20 更新：Sernau 可读重写版核查
+
+Luke Sernau 单树重写版（github.com/lsernau/abc-lean，commit 6b1a33c1a329）经 Sutherland 2026-12-20 00:04 UTC 更新核查：287 项定理、2,513 模块、558,981 行全部检查通过，仅三条标准公理；Sutherland 并在 Lean 中证明 Alpöge 41 项陈述中 40 项可由 abc-lean 定理推出。限定：src/Definitions 与教科书定义一致未形式证明；未同行评议。来源：https://math.mit.edu/~drew/abc-lean/ 、https://github.com/jaredec/todayinai/issues/294 。
