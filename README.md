@@ -19,7 +19,7 @@
 - 纯新闻评论、回顾性文章不收录；只收有明确论文/手稿/证明宣称的条目。
 - BibTeX 中信息不全的字段留空并注释，不编造 DOI/arXiv 号。
 
-## 总索引（68 条，截至 2026-12-21）
+## 总索引（80 条，截至 2026-12-23）
 
 | 日期 | 论文/宣称 | 作者/机构 | 状态 | 笔记 |
 |---|---|---|---|---|
@@ -91,3 +91,15 @@
 | 2026-12-20 | Upper Matching 猜想（2008）大 n 一致证明宣称 | Sidhartha Mani、Pranjal Mittal（Cosecant AI） | 仅声称·作者方 Lean 验证；未同行评议 | [笔记](papers/2026-12-20-upper-matching-conjecture.md) |
 | 2026-12-20 | Plurality is Stablest 与 Standard Simplex 猜想证否宣称 | Yutong Zhang、Yaoran Yang（AI 生成） | 仅声称·未验证；人类理解 none | [笔记](papers/2026-12-20-plurality-is-stablest-disproof.md) |
 | 2026-12-20 | Broué 阿贝尔亏群猜想（1990）归约宣称 | Baoyu Zhang（AI 辅助） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-20-broue-abelian-defect-reduction.md) |
+| 2026-12-21 | GPT-Ada 在 FrontierMath Erdős 基准解出 25/68 道开放问题（Epoch AI 独立评测） | OpenAI（GPT-Ada）；Epoch AI | 机器核查通过（独立评测 + Lean Comparator）；未同行评议 | [笔记](papers/2026-12-21-gpt-ada-frontiermath-erdos.md) |
+| 2026-12-21 | Gilbert–Pollak Steiner 比猜想（1968）证明宣称 | Ji Zeng（ChatGPT-6.3 Astra 辅助） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-21-steiner-ratio-conjecture.md) |
+| 2026-12-21 | Colmez 猜想（CM 域）证明宣称 | Romyar T. Sharifi（Codex） | 仅声称·作者方 Lean 形式化；未同行评议 | [笔记](papers/2026-12-21-colmez-conjecture-cm.md) |
+| 2026-12-21 | 希尔伯特第十问题（ℚ 上）锐化至 17 个未知数宣称 | Zhi-Wei Sun（AI 辅助） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-21-hilbert-tenth-17-unknowns.md) |
+| 2026-12-21 | 只读一次布尔公式随机查询复杂度下界宣称 | Sebastian Ben Daniel（Claude Opus 辅助） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-21-read-once-formula-query-complexity.md) |
+| 2026-12-21 | Erdős 问题 #585（边不交圈）解决宣称 | Xiaolin Wang、Guangmiao Yu（AI 辅助） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-21-erdos-585-edge-disjoint-cycles.md) |
+| 2026-12-21 | Brauer 问题 41（1963）解决宣称 | Baoyu Zhang（AI 辅助） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-21-brauer-problem-41.md) |
+| 2026-12-22 | Anthropic 222 篇 Claude 署名密码学/理论 CS 笔记（crypto-notes，含 Aaronson–Ambainis、P 超线性电路下界、加性基猜想等宣称） | Anthropic（Claude） | 仅声称·未验证；作者方 Lean 未独立重放；未同行评议 | [笔记](papers/2026-12-22-anthropic-crypto-notes.md) |
+| 2026-12-22 | Erdős 问题 #23 奇围长二分化猜想 k=3 情形 Lean 证明宣称 | ahrazzle（Claude Opus 5.6、Gemini Neon） | 仅声称·作者方形式化（第三方抽查）；未同行评议 | [笔记](papers/2026-12-22-erdos-23-odd-girth-bipartization.md) |
+| 2026-12-22 | Erdős 问题 #137（Erdős–Selfridge）证否与 Lean 形式化宣称 | Xiru An（Claude、ChatGPT） | 仅声称·未验证（依赖 OpenAI 未评审预印本）；未同行评议 | [笔记](papers/2026-12-22-erdos-137-powerful-consecutive-products.md) |
+| 2026-12-22 | 稳定域猜想条件性反例（特征 0 稳定非代数闭域） | Conant、Freitag、Terry、Tran、Walsberg、Ye | 条件性（依赖 OpenAI 几何 Lang 宣称）；未同行评议 | [笔记](papers/2026-12-22-stable-fields-conjecture-conditional.md) |
+| 2026-12-22 | Saks–Wigderson 猜想（1986）只读一次公式证明宣称 | Sebastian Ben Daniel（Claude Opus 辅助） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-22-saks-wigderson-read-once-formulas.md) |

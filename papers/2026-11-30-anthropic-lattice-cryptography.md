@@ -23,3 +23,11 @@
 ## 来源
 
 - 公开信：https://cryptography-letter.ai/
+
+## 2026-12-21 更新
+
+Anthropic 发布 Claude Opus 5.6 / Sonnet 5.6，新增分类器将「大多数密码学、数论、复杂度理论、量子算法研究」及部分代数几何、组合数学请求重定向到 5.5 模型（数学课程与常规密码工程不受影响）；Anthropic 称在起草分阶段披露框架、之后收窄过滤，无日期。OpenAI 同日宣布筹备 Daybreak for Cryptography 受信访问试点（面向独立密码学研究者），但开放时间、资格、模型与访问方式均未定。密码学公开信 12-22 计数 338 人（学术 207、业界 71、学生/博后 60）；两家 12-21 帖文均未提及公开信。
+
+来源：https://papex.org/blog/claude-opus-5-6-switched-to-opus-5-5-research-safeguards 、https://aifrontierpost.com/articles/openai-daybreak-for-cryptography-pilot-dec21/ 、https://www.justaparrot.com/e/cryptographers-letter-model-access/
+
+2026-12-21（12-23 检查补记）：IACR 董事会发表《Statement on AI and the Future of Open Cryptographic Research》七项立场——反对政府安全审查/强制发表前审查/特权访问/国籍与机构限制，反对 AI 提供方单方面或与政府闭门安排的一揽子限制，要求保障措施透明、窄口径、可申诉，接受针对具体即时威胁的窄范围限时协调披露，呼吁公平访问与公共投入开放研究基础设施。声明未点名公司；为密码学界机构层面对 12 月限制的回应，不改变弱点细节未公布的状态。来源：https://iacr.org/policy/ai_statement.html 。
