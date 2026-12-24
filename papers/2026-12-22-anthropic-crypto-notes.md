@@ -16,3 +16,7 @@ Anthropic 在 GitHub 发布 anthropics/crypto-notes，共 222 篇编号笔记（
 
 - https://github.com/anthropics/crypto-notes
 - https://github.com/jaredec/todayinai/issues/316
+
+## 2026-12-23 更新：Symbolic Software 审计
+
+密码学审计公司 Symbolic Software（Nadim Kobeissi）称通读全部 222 篇并公布「十个最误导案例」：其指控不是证明错误，而是标题宣称超过定理实际内容，如 000007 ML-DSA Lean 安全证明无定理界定归约总运行时间、ML-KEM/ML-DSA/SHA-3 常量时间证明在真实芯片（笔记自带测试）上不成立；同时称若干纯数学/复杂度笔记干净。此为审计方说法，未同行评议；笔记整体仍仅声称·未验证。来源：https://www.llms.blog/posts/anthropic-posts-222-cryptography-notes-signed-only-by-claude-and-an-audit-finds-ten-overclaiming

@@ -19,7 +19,7 @@
 - 纯新闻评论、回顾性文章不收录；只收有明确论文/手稿/证明宣称的条目。
 - BibTeX 中信息不全的字段留空并注释，不编造 DOI/arXiv 号。
 
-## 总索引（80 条，截至 2026-12-23）
+## 总索引（89 条，截至 2026-12-24）
 
 | 日期 | 论文/宣称 | 作者/机构 | 状态 | 笔记 |
 |---|---|---|---|---|
@@ -103,3 +103,12 @@
 | 2026-12-22 | Erdős 问题 #137（Erdős–Selfridge）证否与 Lean 形式化宣称 | Xiru An（Claude、ChatGPT） | 仅声称·未验证（依赖 OpenAI 未评审预印本）；未同行评议 | [笔记](papers/2026-12-22-erdos-137-powerful-consecutive-products.md) |
 | 2026-12-22 | 稳定域猜想条件性反例（特征 0 稳定非代数闭域） | Conant、Freitag、Terry、Tran、Walsberg、Ye | 条件性（依赖 OpenAI 几何 Lang 宣称）；未同行评议 | [笔记](papers/2026-12-22-stable-fields-conjecture-conditional.md) |
 | 2026-12-22 | Saks–Wigderson 猜想（1986）只读一次公式证明宣称 | Sebastian Ben Daniel（Claude Opus 辅助） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-22-saks-wigderson-read-once-formulas.md) |
+| 2026-12-22 | Szemerédi–Trotter 界逆定理宣称（Tidor，Codex） | Jonathan Tidor | 仅声称·未验证；人类理解 none；未同行评议 | [笔记](papers/2026-12-22-szemeredi-trotter-inverse.md) |
+| 2026-12-23 | Thompson 群 F 不是自动群宣称（Belk 等，ChatGPT 6.2/6.3） | James Belk、Collin Bleak、MJ Johnson、Francesco Matucci | 仅声称·作者方 Lean 形式化；未同行评议 | [笔记](papers/2026-12-23-thompson-group-f-not-automatic.md) |
+| 2026-12-23 | Pisier 二分法（1981）证明宣称（AI 生成、作者仅阐释） | Dylan J. Altschuler、Konstantin Tikhomirov | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-23-pisier-dichotomy.md) |
+| 2026-12-23 | 三维能量超临界散焦非线性波方程有限时间爆破宣称（Choi–Lindblad） | Hyungjun Choi、Hans Lindblad | 仅声称·作者方 Lean 形式化；未同行评议 | [笔记](papers/2026-12-23-supercritical-wave-blowup.md) |
+| 2026-12-23 | 任意高斯混合最优密度估计宣称（Chen–Kalavasis） | Sitan Chen、Alkis Kalavasis | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-23-gaussian-mixture-density-estimation.md) |
+| 2026-12-23 | 三角格单位权 Quantum Max Cut 的 QMA 完全性宣称 | Gharibian、Hecht、Rayudu、Rudolph、Takahashi | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-23-quantum-max-cut-qma.md) |
+| 2026-12-23 | 不变子集问题双边 Hilbert 空间反例宣称（Walmsley，Claude Fable） | David Walmsley | 仅声称·作者方 Lean 形式化；未同行评议 | [笔记](papers/2026-12-23-invariant-subset-two-sided.md) |
+| 2026-12-23 | 九个单位正方形装圆最优半径 Lean 证明宣称（Sadaka/Toluna） | Roy Sadaka、Toluna（Astra/Codex） | 仅声称·作者方 Lean 证明；未同行评议 | [笔记](papers/2026-12-23-nine-squares-circle-packing.md) |
+| 2026-12-24 | 多项 abc…d 猜想等条件性推导宣称（Granville，依赖 OpenAI Vojta） | Andrew Granville | 条件性·仅声称·未验证；未同行评议 | [笔记](papers/2026-12-24-granville-multi-term-abc.md) |

@@ -42,3 +42,7 @@ Lozano-Robledo 公开信签署 12-19 达 439 人（16 日 196、17 日 172、18 
 ## 2026-12-20 更新：Sernau 可读重写版核查
 
 Luke Sernau 单树重写版（github.com/lsernau/abc-lean，commit 6b1a33c1a329）经 Sutherland 2026-12-20 00:04 UTC 更新核查：287 项定理、2,513 模块、558,981 行全部检查通过，仅三条标准公理；Sutherland 并在 Lean 中证明 Alpöge 41 项陈述中 40 项可由 abc-lean 定理推出。限定：src/Definitions 与教科书定义一致未形式证明；未同行评议。来源：https://math.mit.edu/~drew/abc-lean/ 、https://github.com/jaredec/todayinai/issues/294 。
+
+## 2026-12-24 更新：公开信签署达 547 人
+
+Lozano-Robledo 公开信截至 2026-12-24 报道签署 547 人（12-19 为 439 人），仍呼吁 Lean 社区不处理混淆代码；Anthropic 无公开回应见报。此进展不改变机器核查通过、陈述忠实性部分桥接、未同行评议的状态。来源：https://logicfoundry.app/2026/12/24/mathematicians-urge-lean-community-not-to-review-obfuscated-ai-proof-code/

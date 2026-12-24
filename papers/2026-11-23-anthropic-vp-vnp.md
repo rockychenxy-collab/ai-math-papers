@@ -24,3 +24,7 @@ Lean 检查的是形式化陈述；陈述是否等于宣称的定理无人担保
 
 - 状态梳理：https://www.vibemathlab.com/guide/is-vp-vs-vnp-solved
 - 核查梳理：https://papex.org/blog/anthropic-vp-vs-vnp-proof-claim-what-is-checked
+
+## 2026-12-22 更新：外部审计报告
+
+Justin Candler 发布 AI 辅助审计报告（Hexagon 2612.06172v1）：记录固定版本下五个配置端点经 Lean/nanoda 接受，同时指出两处陈述对应反例，独立人类陈述评估仍待进行。状态不变：机器核查通过（陈述层）；未同行评议。来源：https://hexagonmath.org/abs/2612.06172v1 、https://github.com/jaredec/todayinai/issues/333
