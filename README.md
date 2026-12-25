@@ -19,7 +19,7 @@
 - 纯新闻评论、回顾性文章不收录；只收有明确论文/手稿/证明宣称的条目。
 - BibTeX 中信息不全的字段留空并注释，不编造 DOI/arXiv 号。
 
-## 总索引（89 条，截至 2026-12-24）
+## 总索引（100 条，截至 2026-12-25）
 
 | 日期 | 论文/宣称 | 作者/机构 | 状态 | 笔记 |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@
 | 2026-12-18 | Erdős #393 Lean 解决宣称（Hartley，Claude Opus 5.5） | Jonathan S. Hartley | 仅声称·作者方形式化；未同行评议 | [笔记](papers/2026-12-18-erdos-393-hartley.md) |
 | 2026-12-18 | 非对称 root-bit 重构完整相界 Lean 宣称（McCracken） | Gavin McCracken（LLM 辅助） | 仅声称·作者方形式化；未同行评议 | [笔记](papers/2026-12-18-root-bit-reconstruction.md) |
 | 2026-12-19 | 四项 Erdős–Woods 猜想宣称（Codex，条件性） | justin（OpenAI Codex） | 条件性·仅声称·未验证；未同行评议 | [笔记](papers/2026-12-19-erdos-woods-four-term.md) |
-| 2026-12-19 | OpenAI 手稿族 386：BSD 秩猜想、Sha 有限性、椭圆曲线黎曼假设与 Tate 猜想 | OpenAI（未具名内部模型） | 机器核查通过（Sutherland 独立复核，48/48，含自提取 EllipticRH）；首项系数一般情形未定；未同行评议；Clay 未决定 | [笔记](papers/2026-12-19-openai-bsd-family-386.md) |
+| 2026-12-19 | OpenAI 手稿族 386：BSD 秩猜想、Sha 有限性、椭圆曲线黎曼假设与 Tate 猜想 | OpenAI（未具名内部模型） | 机器核查通过（Sutherland 独立复核 48/48，12-24 更严协议复跑仍全过）；首项系数一般情形未定；未同行评议；Clay 12-23 声明未接受、规则不变 | [笔记](papers/2026-12-19-openai-bsd-family-386.md) |
 | 2026-12-19 | Jacobson 猜想（1956）反例宣称 | Jason Bell、Jason Fang（Claude Fable 5.2 发现） | 预印本·未同行评议；仅声称·未验证 | [笔记](papers/2026-12-19-jacobson-conjecture-counterexample.md) |
 | 2026-12-19 | van der Waerden 猜想（1936）完整证明宣称 | Alexei Entin（ChatGPT Astra、Claude Opus 5.5） | 预印本·未同行评议；仅声称·未验证 | [笔记](papers/2026-12-19-van-der-waerden-galois.md) |
 | 2026-12-19 | 单一固定递推 Holonomic Positivity 不可判定宣称 | Bacik、Ouaknine、Wieser、Worrell（ChatGPT Astra） | 预印本·未同行评议；仅声称·未验证 | [笔记](papers/2026-12-19-holonomic-positivity-undecidable.md) |
@@ -112,3 +112,14 @@
 | 2026-12-23 | 不变子集问题双边 Hilbert 空间反例宣称（Walmsley，Claude Fable） | David Walmsley | 仅声称·作者方 Lean 形式化；未同行评议 | [笔记](papers/2026-12-23-invariant-subset-two-sided.md) |
 | 2026-12-23 | 九个单位正方形装圆最优半径 Lean 证明宣称（Sadaka/Toluna） | Roy Sadaka、Toluna（Astra/Codex） | 仅声称·作者方 Lean 证明；未同行评议 | [笔记](papers/2026-12-23-nine-squares-circle-packing.md) |
 | 2026-12-24 | 多项 abc…d 猜想等条件性推导宣称（Granville，依赖 OpenAI Vojta） | Andrew Granville | 条件性·仅声称·未验证；未同行评议 | [笔记](papers/2026-12-24-granville-multi-term-abc.md) |
+| 2026-12-22 | Smale 第 13 问题否定回答与 Koiran 实 τ 猜想证否宣称（Gerko，Codex/Claude） | Alex Gerko（OpenAI Codex、Claude） | 仅声称·作者方 Lean 形式化；未独立重放；未同行评议 | [笔记](papers/2026-12-22-smale-13-koiran-tau.md) |
+| 2026-12-23 | 量子拓扑 Lean 4 形式化库（Jordan 与 Anthropic，约 7700 万行） | David Jordan、Shayne Longpre 等（Anthropic，Claude Opus 5.5/5.6、Fable 5.2） | 形式化库已发布（作者方核查）；定义忠实性未独立审定；未同行评议 | [笔记](papers/2026-12-23-quantum-topology-golden-library.md) |
+| 2026-12-23 | Our Goldbach 大规模协作报告（arXiv:2612.38135） | Our Goldbach（36 位作者附录名单） | 预印本·未同行评议；结果多为条件性（依赖 GRH 形式化宣称） | [笔记](papers/2026-12-23-our-goldbach-collaborative.md) |
+| 2026-12-24 | 三次域类群 2-挠二阶矩宣称（Bhargava–Shankar–Swaminathan） | Manjul Bhargava、Arul Shankar、Ashvin Swaminathan（Claude Fable、ChatGPT、AxiomProver） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-24-cubic-class-group-2torsion.md) |
+| 2026-12-23 | 一维局域哈密顿问题 QMA 完全性宣称（Gharibian 等） | Sevag Gharibian、Georgios Karaiskos、Dorian Rudolph（未指明 AI） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-23-1d-local-hamiltonian-qma.md) |
+| 2026-12-24 | QMA 非交互零知识证明宣称（Shmueli） | Omri Shmueli（未指明 AI） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-24-nizk-qma.md) |
+| 2026-12-24 | QNC⁰_f = QNC¹ 量子电路深度塌缩宣称（Folkertsma–Speelman） | Marten Folkertsma、Florian Speelman（未指明 AI） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-24-qnc-depth-collapse.md) |
+| 2026-12-23 | Knuth MOD₃ 门复杂度猜想证明宣称（Kojevnikov 等） | Arist Kojevnikov、Nikolai Chukhin、Alexander S. Kulikov、Alexander Golovnev（ChatGPT、Codex、Claude） | 仅声称·作者方 Lean 形式化；未同行评议 | [笔记](papers/2026-12-23-knuth-mod3-gate-complexity.md) |
+| 2026-12-24 | Kepler 猜想 Flyspeck 单核闭合宣称（Urban） | Josef Urban（Claude Opus 5.5、Codex Astra 6.3） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-24-kepler-one-kernel.md) |
+| 2026-12-24 | 有限型映射无不变线场与双曲稠密性推广宣称（Rempe） | Lasse Rempe（Codex） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-24-finite-type-no-line-fields.md) |
+| 2026-12-23 | 虚二次域 GL₂ 型阿贝尔簇模性宣称（Dembélé 等，条件性） | Lassina Dembélé、Luis Dieulefait、Nuno Freitas、Ariel Pacetti（未指明 AI） | 条件性·仅声称·未验证；未同行评议 | [笔记](papers/2026-12-23-gl2-modularity-imaginary-quadratic.md) |
