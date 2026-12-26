@@ -19,7 +19,7 @@
 - 纯新闻评论、回顾性文章不收录；只收有明确论文/手稿/证明宣称的条目。
 - BibTeX 中信息不全的字段留空并注释，不编造 DOI/arXiv 号。
 
-## 总索引（100 条，截至 2026-12-25）
+## 总索引（109 条，截至 2026-12-26）
 
 | 日期 | 论文/宣称 | 作者/机构 | 状态 | 笔记 |
 |---|---|---|---|---|
@@ -123,3 +123,12 @@
 | 2026-12-24 | Kepler 猜想 Flyspeck 单核闭合宣称（Urban） | Josef Urban（Claude Opus 5.5、Codex Astra 6.3） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-24-kepler-one-kernel.md) |
 | 2026-12-24 | 有限型映射无不变线场与双曲稠密性推广宣称（Rempe） | Lasse Rempe（Codex） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-24-finite-type-no-line-fields.md) |
 | 2026-12-23 | 虚二次域 GL₂ 型阿贝尔簇模性宣称（Dembélé 等，条件性） | Lassina Dembélé、Luis Dieulefait、Nuno Freitas、Ariel Pacetti（未指明 AI） | 条件性·仅声称·未验证；未同行评议 | [笔记](papers/2026-12-23-gl2-modularity-imaginary-quadratic.md) |
+| 2026-12-24 | 非一致粗 Hadwiger 猜想与 Scott 猜想松弛宣称（Walczak，GPT-6.3 Astra） | Bartosz Walczak（GPT-6.3 Astra） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-24-coarse-hadwiger-scott.md) |
+| 2026-12-25 | 无单位子句加权 MAX SAT 的 7/8 近似算法宣称（Brakensiek 等） | Joshua Brakensiek、Neng Huang、Aaron Potechin、Uri Zwick（ChatGPT/Codex Astra 6.3） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-25-maxsat-7-8-approximation.md) |
+| 2026-12-25 | E^NP 布尔公式超多项式下界等四篇套件宣称（JetBrains Research） | Grigorii Braulov、Nikolai Chukhin、Alexander S. Kulikov、Maksim Levitskii、Georgie Levtsov、Ivan Mihajlin、Alexander V. Smal（Claude Opus 5.6、ChatGPT Astra 6.3、Gemini Neon） | 仅声称·未验证；人类理解 none；未同行评议 | [笔记](papers/2026-12-25-enp-formula-lower-bounds.md) |
+| 2026-12-25 | Hofbauer–Sigmund 复制子动力学猜想反例宣称（Biggar–Papadimitriou） | Oliver Biggar、Christos Papadimitriou（未指明 AI） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-25-hofbauer-sigmund-counterexample.md) |
+| 2026-12-25 | 弱 Hermitian Campana–Peternell 猜想证明宣称（Liu–Yang–Zhang） | Kefeng Liu、Xiaokui Yang、Liangdi Zhang（未指明 AI） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-25-weak-hermitian-campana-peternell.md) |
+| 2026-12-24 | K3#K3 微分同胚保持模 2 连通和分裂宣称（Kronheimer） | Peter Kronheimer（未指明 AI） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-24-k3k3-diffeomorphisms-splitting.md) |
+| 2026-12-25 | 二维小非无散随机漂移扩散定量均匀化宣称（Armstrong 等） | Scott Armstrong、Ahmed Bou-Rabee、Tuomo Kuusi（未指明 AI） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-25-quantitative-homogenization-2d-drift.md) |
+| 2026-12-23 | 完全图 K_n 的 d 维立方体分解谱完成宣称（El-Zanati，ChatGPT） | Saad I. El-Zanati（ChatGPT） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-23-cube-decompositions-kn-spectrum.md) |
+| 2026-12-24 | Ramulus 多智能体系统与 Delaunay 三角剖分最坏拉伸因子精确值宣称（Mo–Cheng–Ding） | Guanlin Mo、Kangke Cheng、Hu Ding（中国科学技术大学） | 预印本·未同行评议；仅声称·未独立验证 | [笔记](papers/2026-12-24-ramulus-delaunay-stretch.md) |
