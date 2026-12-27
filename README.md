@@ -19,7 +19,7 @@
 - 纯新闻评论、回顾性文章不收录；只收有明确论文/手稿/证明宣称的条目。
 - BibTeX 中信息不全的字段留空并注释，不编造 DOI/arXiv 号。
 
-## 总索引（109 条，截至 2026-12-26）
+## 总索引（124 条，截至 2026-12-27）
 
 | 日期 | 论文/宣称 | 作者/机构 | 状态 | 笔记 |
 |---|---|---|---|---|
@@ -132,3 +132,18 @@
 | 2026-12-25 | 二维小非无散随机漂移扩散定量均匀化宣称（Armstrong 等） | Scott Armstrong、Ahmed Bou-Rabee、Tuomo Kuusi（未指明 AI） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-25-quantitative-homogenization-2d-drift.md) |
 | 2026-12-23 | 完全图 K_n 的 d 维立方体分解谱完成宣称（El-Zanati，ChatGPT） | Saad I. El-Zanati（ChatGPT） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-23-cube-decompositions-kn-spectrum.md) |
 | 2026-12-24 | Ramulus 多智能体系统与 Delaunay 三角剖分最坏拉伸因子精确值宣称（Mo–Cheng–Ding） | Guanlin Mo、Kangke Cheng、Hu Ding（中国科学技术大学） | 预印本·未同行评议；仅声称·未独立验证 | [笔记](papers/2026-12-24-ramulus-delaunay-stretch.md) |
+| 2026-12-25 | OpenAI 手稿族 387：完整 BSD 公式（首项系数，数域上阿贝尔簇）宣称 | OpenAI（未具名内部模型） | 仅声称·未独立验证；未同行评议；Clay 未决定 | [笔记](papers/2026-12-25-openai-bsd-family-387.md) |
+| 2026-12-26 | Schur 数超指数下界宣称（Korsky，ChatGPT） | Samuel Korsky（ChatGPT） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-26-schur-numbers-super-exponential.md) |
+| 2026-12-26 | 非对角 Ramsey 数 r(4,t) 量级确定宣称（Chen） | Kaizhe Chen（Princeton，未指明 AI） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-26-off-diagonal-ramsey-r4t.md) |
+| 2026-12-26 | Borsuk 猜想 44 维有限反例宣称（Kolpakov，Codex） | Alexander Kolpakov（OpenAI Codex） | 仅声称·未独立验证；作者方 Lean；未同行评议 | [笔记](papers/2026-12-26-borsuk-dimension-44.md) |
+| 2026-12-26 | 泛包络代数同构问题（特征零）解决宣称（García-Lucas–García-Martínez） | Diego García-Lucas、Xabier García-Martínez（Claude Fable 5.2、Codex Astra 6.3、Claude Opus 5.5） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-26-enveloping-algebra-isomorphism.md) |
+| 2026-12-26 | S₄ 四次域类群 2-挠平均宣称（Bhargava） | Manjul Bhargava（Claude Fable、ChatGPT） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-26-s4-quartic-class-group-2torsion.md) |
+| 2026-12-26 | NEXP ⊄ TC⁰ 与 NSUBEXP ⊄ NC¹ 电路下界宣称（Kintali，Codex） | Shiva Kintali（OpenAI Codex、GPT Astra） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-26-nexp-tc0-lower-bound.md) |
+| 2026-12-26 | Erdős #388 等积不交连续块有限性宣称（Banthia，GPT-6.3 Astra） | Rahil Banthia（GPT-6.3 Astra） | 仅声称·未独立验证；作者方形式核查；未同行评议 | [笔记](papers/2026-12-26-erdos-388-equal-products.md) |
+| 2026-12-25 | Mandelbrot 集局部连通（MLC，1982）Lean 形式证明宣称（Kurik，Claude Opus 5.6） | Kaarel Kurik（Claude Opus 5.6 智能体；形式化 Manvir Jaswal 预印本） | 作者方机器核查；无人类专家评审；未同行评议 | [笔记](papers/2026-12-25-mandelbrot-mlc-lean.md) |
+| 2026-12-23 | Borodin–Kostochka 猜想（1977）Lean 证明宣称（Rabern–Vlessis，Codex 与 Claude） | Brian Rabern、Chris Vlessis（OpenAI Codex、Claude） | 作者方机器核查；未同行评议 | [笔记](papers/2026-12-23-borodin-kostochka-lean.md) |
+| 2026-12-26 | Target Pebbling 猜想（2009）反例宣称（Lundberg） | William Lundberg（AI 参与未指明，Hexagon 标混合文本） | 作者方机器核查；未同行评议 | [笔记](papers/2026-12-26-target-pebbling-counterexample.md) |
+| 2026-12-26 | Justin T. Moore 问题 14.4 回答宣称（Batzoglou，GPT-6.3 Astra） | Serafim Batzoglou（GPT-6.3 Astra in Codex） | 部分机器核查；仅声称·未独立验证；未同行评议 | [笔记](papers/2026-12-26-moore-problem-14-4.md) |
+| 2026-12-26 | Cecotti–Vafa 引力光子实在性猜想反例宣称（Long，ChatGPT） | Christopher D. Long（ChatGPT） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-26-cecotti-vafa-counterexample.md) |
+| 2026-12-21 | Woodin Ultimate-L 猜想失败宣称（Poveda，人类作者）及 AI Lean 形式化 | Alejandro Poveda（论文称未用 AI）；Lean 形式化 The-Anh Vu-Le 与 Claude Code | 预印本·未同行评议；形式化为条件性机器核查 | [笔记](papers/2026-12-21-ultimate-l-failure.md) |
+| 2026-12-27 | Alon–Jaeger–Tarsi 猜想 F₅ 情形证明宣称（Wang–Yang） | Guoqing Wang、Wenkai Yang（未指明语言模型辅助探索与核查） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-27-alon-jaeger-tarsi-f5.md) |

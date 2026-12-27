@@ -39,3 +39,5 @@ Lean 形式化只覆盖比尔猜想与费马大定理，且 OpenAI 自注“Lean
 - https://github.com/openai/math
 - https://cairn-commons.com/guides/beal-conjecture-proof-claim-december-2026
 - https://papex.org/blog/beal-conjecture-openai-proof-claim-lean
+
+2026-12-26 更新：族 385 中的 Erdős–Mollin–Walsh 猜想（无三连续强整数，Erdős #364）获第三方 Lean 形式化（Xiru An，1,553 模块，作者称仅标准公理、leanchecker 重放与隔离重建；仓库 12-15 建、Formal Conjectures PR 12-22 开、12-26 公布）。状态：第三方形式核查（Lean 层）；Formal Conjectures 维护者未评审，论文未同行评议。来源：https://github.com/dawncx0825/JSP-000300-Lean 、https://github.com/jaredec/todayinai/issues/377 。
