@@ -12,7 +12,11 @@
 
 仅声称·未独立验证；作者方 Lean；未同行评议。机器核查（如有）不等于同行评议或数学界接受。
 
+2026-12-28 更新：v2（21:51 UTC）收窄形式化范围——Lean 现仅在「论文所述假设下」验证原存在定理与有限推导，提供这些假设的定量估计只在手稿中证明、未入 Lean。状态仍为仅声称，形式核查覆盖小于 v1 报道所暗示。
+
 ## 来源
 
 - https://hexagonmath.org/abs/2612.08623v1
 - https://github.com/jaredec/todayinai/issues/377
+- https://hexagonmath.org/abs/2612.08623v2
+- https://github.com/jaredec/todayinai/issues/401
