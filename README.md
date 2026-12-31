@@ -19,7 +19,7 @@
 - 纯新闻评论、回顾性文章不收录；只收有明确论文/手稿/证明宣称的条目。
 - BibTeX 中信息不全的字段留空并注释，不编造 DOI/arXiv 号。
 
-## 总索引（135 条，截至 2026-12-29）
+## 总索引（136 条，截至 2026-12-30）
 
 | 日期 | 论文/宣称 | 作者/机构 | 状态 | 笔记 |
 |---|---|---|---|---|
@@ -132,7 +132,7 @@
 | 2026-12-25 | 二维小非无散随机漂移扩散定量均匀化宣称（Armstrong 等） | Scott Armstrong、Ahmed Bou-Rabee、Tuomo Kuusi（未指明 AI） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-25-quantitative-homogenization-2d-drift.md) |
 | 2026-12-23 | 完全图 K_n 的 d 维立方体分解谱完成宣称（El-Zanati，ChatGPT） | Saad I. El-Zanati（ChatGPT） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-23-cube-decompositions-kn-spectrum.md) |
 | 2026-12-24 | Ramulus 多智能体系统与 Delaunay 三角剖分最坏拉伸因子精确值宣称（Mo–Cheng–Ding） | Guanlin Mo、Kangke Cheng、Hu Ding（中国科学技术大学） | 预印本·未同行评议；仅声称·未独立验证 | [笔记](papers/2026-12-24-ramulus-delaunay-stretch.md) |
-| 2026-12-25 | OpenAI 手稿族 387：完整 BSD 公式（首项系数，数域上阿贝尔簇）宣称 | OpenAI（未具名内部模型） | 机器核查通过（Sutherland 12-29：88/88，9 项在作者补丁版）；陈述忠实性待审；未同行评议；Clay 未决定 | [笔记](papers/2026-12-25-openai-bsd-family-387.md) |
+| 2026-12-25 | OpenAI 手稿族 387：完整 BSD 公式（首项系数，数域上阿贝尔簇）宣称 | OpenAI（未具名内部模型） | 机器核查通过（Sutherland 12-29：88/88；Rubinstein 12-30 两补丁版核查 100% 完成）；陈述忠实性待审；未同行评议；Clay 未决定 | [笔记](papers/2026-12-25-openai-bsd-family-387.md) |
 | 2026-12-26 | Schur 数超指数下界宣称（Korsky，ChatGPT） | Samuel Korsky（ChatGPT） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-26-schur-numbers-super-exponential.md) |
 | 2026-12-26 | 非对角 Ramsey 数 r(4,t) 量级确定宣称（Chen） | Kaizhe Chen（Princeton，未指明 AI） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-26-off-diagonal-ramsey-r4t.md) |
 | 2026-12-26 | Borsuk 猜想 44 维有限反例宣称（Kolpakov，Codex） | Alexander Kolpakov（OpenAI Codex） | 仅声称·未独立验证；作者方 Lean；未同行评议 | [笔记](papers/2026-12-26-borsuk-dimension-44.md) |
@@ -158,3 +158,13 @@
 | 2026-12-28 | Olson 猜想：EGZ 定理对一切有限群宣称（Wang） | Guoqing Wang | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-28-olson-conjecture-egz.md) |
 | 2026-12-28 | Λ(2) 问题（Rudin Λ(p) 集 p=2）宣称（Lewko） | Mark Lewko（ChatGPT） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-28-lambda2-rudin-problem.md) |
 | 2026-12-28 | 函数域上全局 Langlands 函子性宣称（Liu，2,596 页） | Jihao Liu（Danus_v6.3 / GPT 6.3-Astra） | 仅声称·未验证；无 Lean；未同行评议 | [笔记](papers/2026-12-28-global-langlands-function-fields.md) |
+| 2026-12-29 | 匿名 constantterm/gln：GL(n) Langlands 互反性、大黎曼猜想等宣称（约 1,816 万行 Lean） | 匿名 constantterm（AI 参与未声明，身份未确认） | 仅声称·未验证；独立核查 6/8 通过、2 无判定（Sutherland 至 12-30）；陈述忠实性待审；未同行评议 | [笔记](papers/2026-12-29-constantterm-gln-langlands.md) |
+| 2026-12-30 | 任意有限染色下单色勾股三元组宣称（Leng 通讯，GPT-6.3 Astra） | James Leng（通讯；全文由 GPT-6.3 Astra 撰写） | 仅声称·未验证；无人类核查；无 Lean；未同行评议 | [笔记](papers/2026-12-30-pythagorean-triples-any-colours.md) |
+| 2026-12-30 | MIP*=RE 新路线与 LIN-MIP*=RE 宣称（Fu 等两团队） | Fu、Qin、Xu、Yao；Fu、Yu、Zhang、Zhao；Haochen Xu（GPT-6.2/6.3 Astra 给出首个证明） | 仅声称·未独立验证；作者部分核查；未同行评议 | [笔记](papers/2026-12-30-mip-star-re-linear-games.md) |
+| 2026-12-30 | 幂零群拟等距刚性宣称（Sauer，GPT-6.3 Astra） | Roman Sauer（Karlsruhe；证明由 GPT-6.2/6.3 Astra 找到） | 仅声称·未独立验证；作者方 Lean；未同行评议 | [笔记](papers/2026-12-30-nilpotent-quasi-isometric-rigidity.md) |
+| 2026-12-30 | 近线性时间最大匹配：专家阐释确认（Chuzhoy–Khanna–Song） | Julia Chuzhoy、Sanjeev Khanna、Junkai Song（阐释 OpenAI 2026-10-06 手稿） | 专家阐释确认（人类重写核查）；未同行评议 | [笔记](papers/2026-12-30-maximum-matching-almost-linear-exposition.md) |
+| 2026-12-30 | 三角移除引理双指数界宣称（Ma–Xie，GPT-6.3 Astra） | Jie Ma、Shengjie Xie（证明由 GPT-6.3 Astra 开发） | 仅声称·未独立验证；作者方 Lean；未同行评议 | [笔记](papers/2026-12-30-triangle-removal-double-exponential.md) |
+| 2026-12-30 | Kelvin 胞在格泡沫中最优宣称（Jin，Codex） | Kaiwen Jin（Codex / GPT-6.3 Astra） | 仅声称·未验证；作者部分核查；未同行评议 | [笔记](papers/2026-12-30-kelvin-lattice-foam.md) |
+| 2026-12-30 | John–Nirenberg 不等式与维数无关宣称（Xie，GPT-6） | Xinyuan Xie（GPT-6.2 Astra 与 GPT-6 Pro 协助） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-30-john-nirenberg-dimension-free.md) |
+| 2026-12-30 | Stanley P-分拆猜想（1972）证明宣称（Li–Liao–Yu） | Teresa Xueshan Li、Yong Liao、Houyi Yu（部分经与 ChatGPT 讨论） | 仅声称·未独立验证；作者自称已核查；无形式证明；未同行评议 | [笔记](papers/2026-12-30-stanley-p-partition.md) |
+| 2026-12-30 | 阶为 6 的多联方块（Graham，Lean） | Peter Graham（AI 模型搜索+Lean 证明） | 有限核查经第三方程序复算一致；无专家评论；未同行评议 | [笔记](papers/2026-12-30-polyomino-order-six.md) |
