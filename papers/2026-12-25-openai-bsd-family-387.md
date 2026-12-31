@@ -2,7 +2,7 @@
 
 - **日期**：2026-12-25
 - **作者/机构**：OpenAI（未具名内部模型）
-- **状态**：机器核查通过（Sutherland 12-29：88/88 全过，其中 9 项在作者两补丁版上）；陈述忠实性待人类审定；未同行评议；Clay 未决定
+- **状态**：机器核查通过（Sutherland 12-29：88/88 全过；Rubinstein 12-30 两补丁版独立核查 100% 完成）；陈述忠实性待人类审定；未同行评议；Clay 未决定
 
 ## 宣称内容
 
@@ -13,6 +13,8 @@
 2026-12-27 Sutherland 上线专项核查页（17:27 UTC 更新）：11 项挑战共 88 项检查中 70 项通过、0 拒绝，椭圆曲线黎曼假设与 MonodromyIndependence 各 8/8 全过，主 NumberFieldBSD 与 strong-BSD 的 comparator/paranoid kernel 仍在跑；Rubinstein 独立核查 18,108 模块编译零报错，comparator 2/11（12-28 00:03 UTC）。检查只覆盖 challenge 文件陈述，陈述是否等于论文宣称不在范围内。未同行评议；Clay 未决定。机器核查不等于同行评议或数学界接受。
 
 2026-12-29 更新：Sutherland 核查页 06:46 UTC 更新，11 项挑战 88 项检查全部通过（每项 8 项：comparator、两项 --compare 与四内核等，仅三条标准公理）；其中 2 项（椭圆曲线黎曼假设、MonodromyIndependence）在已发布提交上全过，余 9 项在已发布提交加作者 12-28 邮件送达的两补丁后全过——已发布版上 Lean 自身内核因内存（至 1.5 TB）无法完成检查，非拒绝，补丁不改 challenge 文件、所查陈述不变，仓库当时仍停在已发布提交。Rubinstein（滑铁卢）独立核查：18,108 模块编译零报错，11/11 challenge/solution 导出对经 con-ron 与 con-leche --verified --compare（Lean v4.37.1）全过，合并导出经 nanoda/con-ron/con-leche 接受，leanchecker 重放 18,085/18,108、官方 Comparator 2/11 仍在跑（12-29 00:57 UTC 页）。Sutherland 明言：所查为 OpenAI challenge 文件陈述，是否表达范围文件与论文宣称不在检查范围内；Rubinstein 页称 Kato 陈述需专家人类审计。未同行评议；Clay 未决定。机器核查通过不等于同行评议或数学界接受。
+
+2026-12-30 更新：Rubinstein（滑铁卢）独立核查页 04:00 UTC 更新，两补丁版核查 100% 完成——18,108/18,108 模块重放、11/11 Comparator（10 项补丁版 + 未改动的 MonodromyIndependence）、6/6 合并导出内核、10/10 paranoid 检查全过；已发布提交上 11/11 导出对 --compare（con-ron 与 con-leche，Lean v4.37.1）此前已全过，官方 Comparator 在已发布版为 2/11、leanchecker 重放 18,085/18,108（0 拒绝），两补丁仍未合入 openai/math 仓库。陈述忠实性（尤其 Kato 陈述需专家审计）与未同行评议、Clay 未决定状态不变。机器核查通过不等于同行评议或数学界接受。
 
 ## 来源
 
