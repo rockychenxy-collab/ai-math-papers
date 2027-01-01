@@ -20,3 +20,7 @@ MIT Andrew Sutherland 独立核查（隔离机器构建、导出 99.7 GB / 2,314
 - https://github.com/jaredec/todayinai/issues/405
 - https://aifrontierpost.com/articles/langlands-lean-audit-6-of-8-checks-dec30/
 - https://sysnote.net/news/constantterm-gln-passes-sutherland-s-comparator-after-an-allocator-fix-its-abc-f
+
+## 2026-12-31 更新：陈述解读工作
+
+Hexagon 12-30/31 清单收录三项针对本库的解读：Martin Raum（2612.12112）以程序把 29 项头条定理还原为普通数学陈述并列出待比对处（AI/none）；Clayton Conway（2612.12649）称两内核接受全部 3,858 项陈述并附含义备注（mixed/some）；justin（2612.13211）称其中一条等价于 Grothendieck–Teichmüller 猜想。这些是陈述忠实性审定的初步材料，非专家裁定；6/8 机器核查、未同行评议状态不变。来源：https://postcutoff.com/e/2026-12-31-hexagon-results-december-31-listing/
