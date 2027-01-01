@@ -19,7 +19,7 @@
 - 纯新闻评论、回顾性文章不收录；只收有明确论文/手稿/证明宣称的条目。
 - BibTeX 中信息不全的字段留空并注释，不编造 DOI/arXiv 号。
 
-## 总索引（136 条，截至 2026-12-30）
+## 总索引（158 条，截至 2026-12-31）
 
 | 日期 | 论文/宣称 | 作者/机构 | 状态 | 笔记 |
 |---|---|---|---|---|
@@ -168,3 +168,16 @@
 | 2026-12-30 | John–Nirenberg 不等式与维数无关宣称（Xie，GPT-6） | Xinyuan Xie（GPT-6.2 Astra 与 GPT-6 Pro 协助） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-30-john-nirenberg-dimension-free.md) |
 | 2026-12-30 | Stanley P-分拆猜想（1972）证明宣称（Li–Liao–Yu） | Teresa Xueshan Li、Yong Liao、Houyi Yu（部分经与 ChatGPT 讨论） | 仅声称·未独立验证；作者自称已核查；无形式证明；未同行评议 | [笔记](papers/2026-12-30-stanley-p-partition.md) |
 | 2026-12-30 | 阶为 6 的多联方块（Graham，Lean） | Peter Graham（AI 模型搜索+Lean 证明） | 有限核查经第三方程序复算一致；无专家评论；未同行评议 | [笔记](papers/2026-12-30-polyomino-order-six.md) |
+| 2026-12-31 | OpenAI 手稿族 388：无外力三维 Navier–Stokes 稳定有限时间爆破宣称（5 篇） | OpenAI（未具名未发布内部模型） | 仅声称·未独立验证；作者方 Lean 目录收录 5/5；未同行评议；Clay 未决定 | [笔记](papers/2026-12-31-openai-navier-stokes-family-388.md) |
+| 2026-12-31 | OpenAI 手稿族 389：算术张量曲线——大黎曼猜想、Ramanujan 与 GL(n) Langlands 宣称（39 篇） | OpenAI（未具名未发布内部模型） | 仅声称·未独立验证；作者方 Lean 目录收录 11/39；未同行评议；Clay 未决定 | [笔记](papers/2026-12-31-openai-arithmetic-tensor-curve-family-389.md) |
+| 2026-12-31 | OpenAI 手稿族 390：真空引力坍缩中弱/强宇宙监督均失效宣称（6 篇） | OpenAI（未具名未发布内部模型） | 仅声称·未独立验证；作者方 Lean 目录收录 6/6；未同行评议 | [笔记](papers/2026-12-31-openai-cosmic-censorship-family-390.md) |
+| 2026-12-31 | OpenAI 手稿族 391：牛顿多体爆炸与 Simon 猜想宣称（5 篇） | OpenAI（未具名未发布内部模型） | 仅声称·未独立验证；作者方 Lean 目录收录 5/5；未同行评议 | [笔记](papers/2026-12-31-openai-newtonian-explosions-family-391.md) |
+| 2026-12-30 | Sanso 宣称 AI 辅助椭圆曲线攻击在 P-521/P-384 上优于 Pollard rho（方法未公开） | Antonio Sanso（Ethereum Foundation，Project ManhattAIn） | 仅声称·未验证；方法保密、仅公布论文哈希；无实际攻破宣称 | [笔记](papers/2026-12-30-sanso-elliptic-curve-p521-p384.md) |
+| 2026-12-31 | Auslander 猜想（1964）全维宣称（Peng–Wu） | Qian Peng、Peiwei Wu（Hexagon 2612.12836，mixed/some） | 仅声称·未验证；主论证不在 Lean；未同行评议 | [笔记](papers/2026-12-31-auslander-conjecture-all-dimensions.md) |
+| 2026-12-31 | Virasoro 猜想全亏格宣称（Liu–Xu，Codex 辅助） | Kefeng Liu、Hao Xu（Hexagon 2612.13261，mixed/some） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-31-virasoro-conjecture-gromov-witten.md) |
+| 2026-12-31 | 自由群稳定换位子长度谱良序宣称（Calegari，证否自身猜想） | Danny Calegari（Hexagon 2612.129782，AI/some） | 仅声称·未验证；作者已读第一部分大部；未同行评议 | [笔记](papers/2026-12-31-calegari-stable-commutator-length-spectrum.md) |
+| 2026-12-31 | 超越 Turán 密度 3-图宣称（Li–Liu–Liu，答 Fox 2011） | Heng Li、Hong Liu、Xizhi Liu（Hexagon 2612.12316，mixed/all） | 仅声称·未验证；作者称完全理解；未同行评议 | [笔记](papers/2026-12-31-transcendental-turan-density-3graph.md) |
+| 2026-12-31 | 八面体 Ramsey–Turán 密度 1/8 宣称（Balogh 等） | József Balogh、Ce Chen、Suyun Jiang、Hong Liu、Ningyuan Yang（Hexagon 2612.12259，AI/some） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-31-ramsey-turan-octahedron-density.md) |
+| 2026-12-31 | Harary–Kainen–Schwenk 猜想（1973）交叉数宣称（Fang） | Yiheng Fang（Hexagon 2612.12231，AI/some） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-31-harary-kainen-schwenk-crossing.md) |
+| 2026-12-31 | Zhu 代数决定有理性宣称（Gibney–Krashen） | Angela Gibney、Daniel Krashen（Hexagon 2612.12815，mixed/all） | 仅声称·未验证；作者称完全理解；未同行评议 | [笔记](papers/2026-12-31-zhu-algebra-rationality-voa.md) |
+| 2026-12-31 | Walsh–Hadamard/Fourier 最优电路宣称（Alman，Astra 发现） | Josh Alman（Hexagon 2612.127324，mixed/some） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-31-walsh-hadamard-fourier-optimal-circuits.md) |
