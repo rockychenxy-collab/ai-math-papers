@@ -19,7 +19,7 @@
 - 纯新闻评论、回顾性文章不收录；只收有明确论文/手稿/证明宣称的条目。
 - BibTeX 中信息不全的字段留空并注释，不编造 DOI/arXiv 号。
 
-## 总索引（158 条，截至 2026-12-31）
+## 总索引（168 条，截至 2027-01-02）
 
 | 日期 | 论文/宣称 | 作者/机构 | 状态 | 笔记 |
 |---|---|---|---|---|
@@ -168,7 +168,7 @@
 | 2026-12-30 | John–Nirenberg 不等式与维数无关宣称（Xie，GPT-6） | Xinyuan Xie（GPT-6.2 Astra 与 GPT-6 Pro 协助） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-30-john-nirenberg-dimension-free.md) |
 | 2026-12-30 | Stanley P-分拆猜想（1972）证明宣称（Li–Liao–Yu） | Teresa Xueshan Li、Yong Liao、Houyi Yu（部分经与 ChatGPT 讨论） | 仅声称·未独立验证；作者自称已核查；无形式证明；未同行评议 | [笔记](papers/2026-12-30-stanley-p-partition.md) |
 | 2026-12-30 | 阶为 6 的多联方块（Graham，Lean） | Peter Graham（AI 模型搜索+Lean 证明） | 有限核查经第三方程序复算一致；无专家评论；未同行评议 | [笔记](papers/2026-12-30-polyomino-order-six.md) |
-| 2026-12-31 | OpenAI 手稿族 388：无外力三维 Navier–Stokes 稳定有限时间爆破宣称（5 篇） | OpenAI（未具名未发布内部模型） | 仅声称·未独立验证；作者方 Lean 目录收录 5/5；未同行评议；Clay 未决定 | [笔记](papers/2026-12-31-openai-navier-stokes-family-388.md) |
+| 2026-12-31 | OpenAI 手稿族 388：无外力三维 Navier–Stokes 稳定有限时间爆破宣称（5 篇） | OpenAI（未具名未发布内部模型） | 机器核查通过（Jordan Last AI 辅助重建，六检查器接受，2027-01-01；陈述为 Formal Conjectures 官方陈述）；五篇手稿无专家评审；未同行评议；Clay 未决定 | [笔记](papers/2026-12-31-openai-navier-stokes-family-388.md) |
 | 2026-12-31 | OpenAI 手稿族 389：算术张量曲线——大黎曼猜想、Ramanujan 与 GL(n) Langlands 宣称（39 篇） | OpenAI（未具名未发布内部模型） | 仅声称·未独立验证；作者方 Lean 目录收录 11/39；未同行评议；Clay 未决定 | [笔记](papers/2026-12-31-openai-arithmetic-tensor-curve-family-389.md) |
 | 2026-12-31 | OpenAI 手稿族 390：真空引力坍缩中弱/强宇宙监督均失效宣称（6 篇） | OpenAI（未具名未发布内部模型） | 仅声称·未独立验证；作者方 Lean 目录收录 6/6；未同行评议 | [笔记](papers/2026-12-31-openai-cosmic-censorship-family-390.md) |
 | 2026-12-31 | OpenAI 手稿族 391：牛顿多体爆炸与 Simon 猜想宣称（5 篇） | OpenAI（未具名未发布内部模型） | 仅声称·未独立验证；作者方 Lean 目录收录 5/5；未同行评议 | [笔记](papers/2026-12-31-openai-newtonian-explosions-family-391.md) |
@@ -181,3 +181,13 @@
 | 2026-12-31 | Harary–Kainen–Schwenk 猜想（1973）交叉数宣称（Fang） | Yiheng Fang（Hexagon 2612.12231，AI/some） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-31-harary-kainen-schwenk-crossing.md) |
 | 2026-12-31 | Zhu 代数决定有理性宣称（Gibney–Krashen） | Angela Gibney、Daniel Krashen（Hexagon 2612.12815，mixed/all） | 仅声称·未验证；作者称完全理解；未同行评议 | [笔记](papers/2026-12-31-zhu-algebra-rationality-voa.md) |
 | 2026-12-31 | Walsh–Hadamard/Fourier 最优电路宣称（Alman，Astra 发现） | Josh Alman（Hexagon 2612.127324，mixed/some） | 仅声称·未验证；未同行评议 | [笔记](papers/2026-12-31-walsh-hadamard-fourier-optimal-circuits.md) |
+| 2026-12-28 | 管道泊肃叶流转捩阈值：Goel 的 AI 预印本与陈琦–Masmoudi–韦东奕–章志飞 422 页 arXiv | Dave Goel（AI 主导）；陈琦等 | Goel 仅声称·未验证（none）；四人预印本·未同行评议 | [笔记](papers/2026-12-28-goel-pipe-poiseuille-wei-team.md) |
+| 2027-01-01 | Earth–Moon 问题十一色宣称（Volec，Lean） | Jan Volec（Hexagon 2612.13496，AI/none） | 仅声称·未验证；未同行评议 | [笔记](papers/2027-01-01-earth-moon-eleven-colours.md) |
+| 2027-01-01 | 立方体不能切成恰好 47 个小立方体宣称（Tang） | Jinqi Tang（Hexagon 2612.134024，AI/none） | 仅声称·未验证；未同行评议 | [笔记](papers/2027-01-01-cube-47-dissection.md) |
+| 2027-01-01 | 8/24 维球填充无 magic functions 简化证明宣称（Song） | Lark Song（Hexagon 2701.00234，mixed/all） | 仅声称·未验证；未同行评议 | [笔记](papers/2027-01-01-sphere-packing-no-magic-functions.md) |
+| 2027-01-01 | Kadison–Kastler 1972：接近的可分 C* 代数不必同构宣称（Wang） | Sichen Wang（Hexagon 2612.13315，mixed/all） | 仅声称·未验证；未同行评议 | [笔记](papers/2027-01-01-kadison-kastler-close-cstar.md) |
+| 2027-01-01 | 平面图树宽多项式时间宣称（van der Zanden） | Tom van der Zanden（Hexagon 2612.13463，AI/none） | 仅声称·未验证；未同行评议 | [笔记](papers/2027-01-01-planar-treewidth-polynomial.md) |
+| 2027-01-01 | AES-192 十一轮攻击宣称（Shen–Yu） | Yantian Shen、Hongbo Yu（Hexagon 2612.13508，AI/none） | 仅声称·未验证；完整版不受影响；未同行评议 | [笔记](papers/2027-01-01-aes192-11-rounds-attack.md) |
+| 2027-01-01 | Weiss 可顺从群问题宣称（Wang，Lean） | Ruijun Wang（Hexagon 2701.00126，AI/none） | 仅声称·未验证；未同行评议 | [笔记](papers/2027-01-01-weiss-amenable-groups.md) |
+| 2027-01-01 | Stokes 1880 水波 120 度尖角宣称（Kriventsov–Weiss） | Dennis Kriventsov、Georg Weiss（Hexagon 2701.004982，mixed/all） | 仅声称·未验证；未同行评议 | [笔记](papers/2027-01-01-stokes-wave-corner.md) |
+| 2027-01-02 | Artin 猜想：同奇数次对角型组宣称（Nguyen-Dang） | Khai-Hoan Nguyen-Dang（Hexagon，mixed/some） | 仅声称·未验证；未同行评议 | [笔记](papers/2027-01-02-artin-diagonal-forms.md) |
